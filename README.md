@@ -14,8 +14,9 @@ Estudante de Tecnologia em Segurança da Informação na FATEC Americana (2024�
 
 ## Projetos
 
-- **Sandbox para análise de malwares** — ambiente isolado para análise de amostras
-- **Estudo de Threat Landscape / CTI** — levantamento de ameaças e indicadores
+- [Sandbox para análise de malwares](https://github.com/andreilemme/sandbox-analise-malwares) — laboratório isolado com FlareVM + REMnux no VirtualBox, com script de análise estática e fluxo completo de análise
+- [Threat Landscape / CTI](https://github.com/andreilemme/threat-landscape-cti) — panorama de ameaças mapeado no MITRE ATT&CK, com metodologia, IOCs de exemplo e script de consulta ao ATT&CK
+- [Meus primeiros códigos em Python](https://github.com/andreilemme/Meus-primeiros-c-digos-em-Python-) — primeiros estudos de Python da faculdade e autodidata
 
 ## Ferramentas
 
