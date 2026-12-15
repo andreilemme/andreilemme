@@ -7,21 +7,24 @@ Estudante de Tecnologia em Segurança da Informação na FATEC Americana (2024�
 ## O que eu faço
 
 - Monitoramento e triagem de alertas de segurança (SOC N1/N2)
-- Resposta a incidentes e análise de IOCs
-- Gestão de vulnerabilidades e apoio a CTI
-- Análise de malwares em sandbox
+- Resposta a incidentes, planos de resposta e análise de IOCs
+- Gestão de vulnerabilidades com CVSS e OWASP Risk Rating
+- Threat Intelligence e mapeamento no MITRE ATT&CK
+- Análise de malwares em sandbox e perícia forense digital
+- Criptografia aplicada: RSA, GnuPG, hashes e assinatura digital
+- Redes e segmentação: firewalls, NGINX, DNS e modelagem de ameaças
 - DLP no Google Workspace
 
 ## Projetos
 
 - [Sandbox para análise de malwares](https://github.com/andreilemme/sandbox-analise-malwares) — laboratório isolado com FlareVM + REMnux no VirtualBox, com script de análise estática e fluxo completo de análise
 - [Threat Landscape / CTI](https://github.com/andreilemme/threat-landscape-cti) — panorama de ameaças mapeado no MITRE ATT&CK, com metodologia, IOCs de exemplo e script de consulta ao ATT&CK
-- [Estudos e projetos de segurança](https://github.com/andreilemme/estudos-e-projetos-seguranca) — plano de resposta a incidentes, perícia forense, OWASP Risk Rating, modelagem de ameaças STRIDE e rede hospitalar, com leitura defensiva para SOC
+- [Estudos e projetos de segurança](https://github.com/andreilemme/estudos-e-projetos-seguranca) — 14 estudos e projetos: resposta a incidentes, perícia forense, CVSS/OWASP, escalonamento de privilégio, criptografia RSA/GnuPG, NGINX/Unbound, modelagem de ameaças e redes, com leitura defensiva para SOC
 - [Meus primeiros códigos em Python](https://github.com/andreilemme/python-primeiros-passos) — primeiros estudos de Python da faculdade e autodidata
 
 ## Ferramentas
 
-CrowdStrike Falcon · Trend Micro · Wireshark · Nmap · Splunk/SIEM · MITRE ATT&CK · Google Workspace Admin/DLP · Linux · Windows · VirusTotal
+CrowdStrike Falcon · Trend Micro · Wireshark · Nmap · Splunk/SIEM · MITRE ATT&CK · GnuPG · NGINX · Google Workspace Admin/DLP · Linux · Windows · Python · VirusTotal
 
 ## Certificações
 
@@ -35,6 +38,7 @@ CrowdStrike Falcon · Trend Micro · Wireshark · Nmap · Splunk/SIEM · MITRE A
 - [Boas Práticas de Cibersegurança](https://certs.ibsec.com.br?cert_hash=82a3a4173134c4a7) — IBSEC (2025)
 - Introdução ao Hacking e Pentesting 2.0 — Solyd Offensive Security (2025)
 - DevOps & Agile Culture — FIAP (2025)
+- AWS Academy Graduate — Cloud Security Foundations — AWS (2025)
 - Google Cybersecurity Professional — Google (2025)
 
 ## Contato
