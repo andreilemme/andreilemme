@@ -19,7 +19,7 @@ Information Security student at FATEC Americana (2024–2027). Former Infrastruc
 
 - [Malware analysis sandbox](https://github.com/andreilemme/sandbox-analise-malwares) — isolated lab with FlareVM + REMnux on VirtualBox, static analysis script and full analysis workflow (in Portuguese)
 - [Threat Landscape / CTI](https://github.com/andreilemme/threat-landscape-cti) — threat landscape mapped to MITRE ATT&CK, with methodology, sample IOCs and an ATT&CK query script (in Portuguese)
-- [Security studies and projects](https://github.com/andreilemme/estudos-e-projetos-seguranca) — 14 studies and projects: incident response, digital forensics, CVSS/OWASP, privilege escalation, RSA/GnuPG cryptography, NGINX/Unbound, threat modeling and networks, with a defensive SOC reading (in Portuguese)
+- [Security studies and projects](https://github.com/andreilemme/estudos-e-projetos-seguranca) — 18 studies and projects: incident response, digital forensics, CVSS/OWASP, privilege escalation, RSA/GnuPG cryptography, NGINX/Unbound, threat modeling and networks, with a defensive SOC reading (in Portuguese)
 - [My first Python code](https://github.com/andreilemme/python-primeiros-passos) — early Python studies from college and self-study
 
 ## Tools
