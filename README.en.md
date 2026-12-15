@@ -24,7 +24,7 @@ Information Security student at FATEC Americana (2024–2027). Former Infrastruc
 
 ## Tools
 
-CrowdStrike Falcon · Trend Micro · Wireshark · Nmap · Splunk/SIEM · MITRE ATT&CK · GnuPG · NGINX · Google Workspace Admin/DLP · Linux · Windows · Python · VirusTotal
+Wazuh · CrowdStrike Falcon · Trend Micro · Wireshark · Nmap · Splunk/SIEM · MITRE ATT&CK · GnuPG · NGINX · Google Workspace Admin/DLP · Linux · Windows · Python · VirusTotal
 
 ## Certifications
 

@@ -17,6 +17,7 @@ Estudante de Tecnologia em Segurança da Informação na FATEC Americana (2024�
 
 ## Projetos
 
+- [Lab de detecção SOC com Wazuh](https://github.com/andreilemme/deteccoes-soc-wazuh) — SIEM em VM com agente no endpoint, simulações MITRE ATT&CK, alertas reais e triagem documentada
 - [Sandbox para análise de malwares](https://github.com/andreilemme/sandbox-analise-malwares) — laboratório isolado com FlareVM + REMnux no VirtualBox, com script de análise estática e fluxo completo de análise
 - [Threat Landscape / CTI](https://github.com/andreilemme/threat-landscape-cti) — panorama de ameaças mapeado no MITRE ATT&CK, com metodologia, IOCs de exemplo e script de consulta ao ATT&CK
 - [Estudos e projetos de segurança](https://github.com/andreilemme/estudos-e-projetos-seguranca) — 18 estudos e projetos: resposta a incidentes, perícia forense, CVSS/OWASP, escalonamento de privilégio, criptografia RSA/GnuPG, NGINX/Unbound, modelagem de ameaças e redes, com leitura defensiva para SOC
@@ -24,7 +25,7 @@ Estudante de Tecnologia em Segurança da Informação na FATEC Americana (2024�
 
 ## Ferramentas
 
-CrowdStrike Falcon · Trend Micro · Wireshark · Nmap · Splunk/SIEM · MITRE ATT&CK · GnuPG · NGINX · Google Workspace Admin/DLP · Linux · Windows · Python · VirusTotal
+Wazuh · CrowdStrike Falcon · Trend Micro · Wireshark · Nmap · Splunk/SIEM · MITRE ATT&CK · GnuPG · NGINX · Google Workspace Admin/DLP · Linux · Windows · Python · VirusTotal
 
 ## Certificações
 
