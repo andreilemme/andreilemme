@@ -29,17 +29,12 @@ Wazuh · CrowdStrike Falcon · Trend Micro · Wireshark · Nmap · Splunk/SIEM �
 ## Certificações
 
 - [**OCI Foundations Associate (certificação Oracle)**](https://catalog-education.oracle.com/pls/certview/sharebadge?id=B2E97D4AEF399EA3FFCBA9C254763D5D7E8454FABA976313C3DCF66302DFE0AF) — Oracle (2026)
-- [AWS Academy Graduate — Cloud Architecting (badge de conclusão de treinamento)](https://www.credly.com/badges/d1c584fd-811d-4b0e-ab33-9d48198762c4/linked_in_profile) — AWS (2026)
-- Foundation Level Threat Intelligence Analyst — ArcX (2026)
-- [Analista SOC na Era da IA](https://certs.ibsec.com.br?cert_hash=e0245631a0be7ed1) — IBSEC (2026)
-- [Privacidade e Proteção de Dados LGPD/GDPR na Era da IA](https://certs.ibsec.com.br?cert_hash=17984efc08546e46) — IBSEC (2026)
 - [SOC Analyst Learning Path](https://app.letsdefend.io//certificate/show/1d194e99-ae3a-41ce-af8c-2c80a4c3c28f) — LetsDefend (2026)
-- [Gerenciamento de Ameaças Cibernéticas](https://www.credly.com/badges/5b74430b-663f-4901-aef6-d99b41719e97) — Cisco Networking Academy / FATEC Americana (2025)
-- [Boas Práticas de Cibersegurança](https://certs.ibsec.com.br?cert_hash=82a3a4173134c4a7) — IBSEC (2025)
-- Introdução ao Hacking e Pentesting 2.0 — Solyd Offensive Security (2025)
-- DevOps & Agile Culture — FIAP (2025)
-- AWS Academy Graduate — Cloud Security Foundations — AWS (2025)
+- Foundation Level Threat Intelligence Analyst — ArcX (2026)
 - Google Cybersecurity Professional — Google (2025)
+- [Analista SOC na Era da IA](https://certs.ibsec.com.br?cert_hash=e0245631a0be7ed1) — IBSEC (2026)
+
+Lista completa no LinkedIn.
 
 ## Laboratórios
 

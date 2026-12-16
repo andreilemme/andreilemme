@@ -28,17 +28,12 @@ Wazuh · CrowdStrike Falcon · Trend Micro · Wireshark · Nmap · Splunk/SIEM �
 ## Certifications
 
 - **OCI Foundations Associate (Oracle certification)** — Oracle (2026)
-- AWS Academy Graduate — Cloud Architecting (training completion badge) — AWS (2026)
-- Foundation Level Threat Intelligence Analyst — ArcX (2026)
-- SOC Analyst in the AI Era — IBSEC (2026)
-- LGPD/GDPR Privacy and Data Protection in the AI Era — IBSEC (2026)
 - SOC Analyst Learning Path — LetsDefend (2026)
-- Cyber Threat Management — Cisco Networking Academy / FATEC Americana (2025)
-- Cybersecurity Best Practices — IBSEC (2025)
-- Introduction to Hacking and Pentesting 2.0 — Solyd Offensive Security (2025)
-- DevOps & Agile Culture — FIAP (2025)
-- AWS Academy Graduate — Cloud Security Foundations — AWS (2025)
+- Foundation Level Threat Intelligence Analyst — ArcX (2026)
 - Google Cybersecurity Professional — Google (2025)
+- SOC Analyst in the AI Era — IBSEC (2026)
+
+Full list on LinkedIn.
 
 ## Labs
 
