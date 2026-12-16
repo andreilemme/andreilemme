@@ -1,3 +1,7 @@
+![Andrei Leme de Alvarenga](github-banner.png)
+
+![SOC](https://img.shields.io/badge/SOC-Blue%20Team-0a66c2) ![CrowdStrike](https://img.shields.io/badge/CrowdStrike-Falcon-e01f26) ![Trend Micro](https://img.shields.io/badge/Trend%20Micro-EDR-d71920) ![Wazuh](https://img.shields.io/badge/Wazuh-SIEM-00a9e0) ![MITRE ATT&CK](https://img.shields.io/badge/MITRE-ATT%26CK-8b0000) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+
 # Andrei Leme de Alvarenga
 
 **Junior SOC Analyst | Blue Team | Information Security**
@@ -9,7 +13,7 @@ Information Security student at FATEC Americana (2024–2027). Former Infrastruc
 - Security alert monitoring and triage (SOC N1/N2)
 - Incident response, response plans and IOC analysis
 - Vulnerability management with CVSS and OWASP Risk Rating
-- Threat Intelligence and MITRE ATT&CK mapping
+- Threat Intelligence, Threat Hunting and MITRE ATT&CK mapping
 - Malware analysis in a sandbox and digital forensics
 - Applied cryptography: RSA, GnuPG, hashes and digital signatures
 - Networks and segmentation: firewalls, NGINX, DNS and threat modeling
