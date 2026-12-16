@@ -20,7 +20,6 @@ Information Security student at FATEC Americana (2024–2027). Former Infrastruc
 - [Malware analysis sandbox](https://github.com/andreilemme/sandbox-analise-malwares) — isolated lab with FlareVM + REMnux on VirtualBox, static analysis script and full analysis workflow (in Portuguese)
 - [Threat Landscape / CTI](https://github.com/andreilemme/threat-landscape-cti) — threat landscape mapped to MITRE ATT&CK, with methodology, sample IOCs and an ATT&CK query script (in Portuguese)
 - [Security studies and projects](https://github.com/andreilemme/estudos-e-projetos-seguranca) — 18 studies and projects: incident response, digital forensics, CVSS/OWASP, privilege escalation, RSA/GnuPG cryptography, NGINX/Unbound, threat modeling and networks, with a defensive SOC reading (in Portuguese)
-- [My first Python code](https://github.com/andreilemme/python-primeiros-passos) — early Python studies from college and self-study
 
 ## Tools
 
@@ -28,18 +27,22 @@ Wazuh · CrowdStrike Falcon · Trend Micro · Wireshark · Nmap · Splunk/SIEM �
 
 ## Certifications
 
-- AWS Academy Graduate — Cloud Architecting — AWS (2026)
+- **OCI Foundations Associate (Oracle certification)** — Oracle (2026)
+- AWS Academy Graduate — Cloud Architecting (training completion badge) — AWS (2026)
 - Foundation Level Threat Intelligence Analyst — ArcX (2026)
 - SOC Analyst in the AI Era — IBSEC (2026)
 - LGPD/GDPR Privacy and Data Protection in the AI Era — IBSEC (2026)
 - SOC Analyst Learning Path — LetsDefend (2026)
-- OCI Foundations Associate — Oracle (2026)
 - Cyber Threat Management — Cisco Networking Academy / FATEC Americana (2025)
 - Cybersecurity Best Practices — IBSEC (2025)
 - Introduction to Hacking and Pentesting 2.0 — Solyd Offensive Security (2025)
 - DevOps & Agile Culture — FIAP (2025)
 - AWS Academy Graduate — Cloud Security Foundations — AWS (2025)
 - Google Cybersecurity Professional — Google (2025)
+
+## Labs
+
+- TryHackMe: Jr Penetration Tester path in progress, with a defensive SOC reading
 
 ## Contact
 
