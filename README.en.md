@@ -21,9 +21,11 @@ Information Security student at FATEC Americana (2024–2027). Former Infrastruc
 
 ## Projects
 
+- [SOC detection lab with Wazuh](https://github.com/andreilemme/deteccoes-soc-wazuh) — SIEM in a VM with an endpoint agent, MITRE ATT&CK simulations, real alerts and documented triage (in Portuguese)
 - [Malware analysis sandbox](https://github.com/andreilemme/sandbox-analise-malwares) — isolated lab with FlareVM + REMnux on VirtualBox, static analysis script and full analysis workflow (in Portuguese)
 - [Threat Landscape / CTI](https://github.com/andreilemme/threat-landscape-cti) — threat landscape mapped to MITRE ATT&CK, with methodology, sample IOCs and an ATT&CK query script (in Portuguese)
 - [Security studies and projects](https://github.com/andreilemme/estudos-e-projetos-seguranca) — 18 studies and projects: incident response, digital forensics, CVSS/OWASP, privilege escalation, RSA/GnuPG cryptography, NGINX/Unbound, threat modeling and networks, with a defensive SOC reading (in Portuguese)
+- [Red Team studies and projects](https://github.com/andreilemme/estudos-red-team) — offensive techniques in authorized labs with a defensive reading: passive and active reconnaissance and manual web application exploration, from the TryHackMe Jr Penetration Tester path (in Portuguese)
 
 ## Tools
 

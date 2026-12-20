@@ -25,6 +25,7 @@ Estudante de Tecnologia em Segurança da Informação na FATEC Americana (2024�
 - [Sandbox para análise de malwares](https://github.com/andreilemme/sandbox-analise-malwares) — laboratório isolado com FlareVM + REMnux no VirtualBox, com script de análise estática e fluxo completo de análise
 - [Threat Landscape / CTI](https://github.com/andreilemme/threat-landscape-cti) — panorama de ameaças mapeado no MITRE ATT&CK, com metodologia, IOCs de exemplo e script de consulta ao ATT&CK
 - [Estudos e projetos de segurança](https://github.com/andreilemme/estudos-e-projetos-seguranca) — 18 estudos e projetos: resposta a incidentes, perícia forense, CVSS/OWASP, escalonamento de privilégio, criptografia RSA/GnuPG, [NGINX/Unbound](https://github.com/andreilemme/estudos-e-projetos-seguranca/blob/main/redes/nginx-unbound-laboratorio.md), modelagem de ameaças e redes, com leitura defensiva para SOC
+- [Estudos e projetos de Red Team](https://github.com/andreilemme/estudos-red-team) — técnicas ofensivas em laboratório autorizado, com leitura defensiva: reconhecimento passivo e ativo e exploração manual de aplicação web, a partir da trilha Jr Penetration Tester do TryHackMe
 
 ## Ferramentas
 
