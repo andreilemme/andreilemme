@@ -32,8 +32,8 @@ Wazuh · CrowdStrike Falcon · Trend Micro · Wireshark · Nmap · Splunk/SIEM �
 
 - **OCI Foundations Associate (Oracle certification)**: Oracle (2026)
 - SOC Analyst Learning Path, LetsDefend (2026)
-- Foundation Level Threat Intelligence Analyst, ArcX (2026)
-- Google Cybersecurity Professional, Google (2025)
+- [Foundation Level Threat Intelligence Analyst](https://arcx.io/verify-certificate?id=3eacc267bb3797b712fbac6f96d5882999c8db82&k=03a222a2d7524e6c9aa2d24db778ae83&utm_source=arcx_badge&utm_medium=social): ArcX (2026)
+- [Google Cybersecurity Professional](https://www.credly.com/badges/dc720d9c-fe3e-4f83-bbad-63e6bfeb73cf/linked_in_profile): Google (2025)
 - SOC Analyst in the AI Era, IBSEC (2026)
 
 Full list on LinkedIn.
