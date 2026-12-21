@@ -30,6 +30,7 @@ Wazuh · CrowdStrike Falcon · Trend Micro · Wireshark · Nmap · MITRE ATT&CK 
 
 ## Certifications
 
+- [Fortinet NSE 3 Certified in Cybersecurity](https://www.credly.com/badges/557230ca-584e-46c2-b61a-5179f698db06/public_url): Fortinet (2026)
 - [Fortinet NSE 2 Certified in Cybersecurity](https://www.credly.com/badges/981d6e10-63d8-41e5-873c-e75e8e6f9f4a/public_url): Fortinet (2026)
 - [Fortinet NSE 1 Certified in Cybersecurity](https://www.credly.com/badges/d3aed84b-60ae-401c-bbc2-194fc097b0a3/public_url): Fortinet (2026)
 - [**OCI Foundations Associate (Oracle certification)**](https://catalog-education.oracle.com/pls/certview/sharebadge?id=B2E97D4AEF399EA3FFCBA9C254763D5D7E8454FABA976313C3DCF66302DFE0AF): Oracle (2026)
