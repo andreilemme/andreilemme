@@ -10,22 +10,19 @@ Information Security student at FATEC Americana (2024–2027). Former Infrastruc
 
 ## What I do
 
-- Security alert monitoring and triage (SOC N1/N2)
-- Incident response, response plans and IOC analysis
-- Vulnerability management with CVSS and OWASP Risk Rating
-- Threat Intelligence, Threat Hunting and MITRE ATT&CK mapping
-- Malware analysis in a sandbox and digital forensics
-- Applied cryptography: RSA, GnuPG, hashes and digital signatures
-- Networks and segmentation: firewalls, NGINX, DNS and threat modeling
-- DLP on Google Workspace
+- Alert triage in SOC N1/N2, more than 10 alerts a day at CPQD, with CrowdStrike Falcon and Trend Micro across more than 1,000 endpoints
+- Incident response and vulnerability management, around 20 patches a week and criticals fixed within 15 days
+- Google Workspace DLP, which I helped build from scratch and put into production
+- Threat Intelligence and occasional Threat Hunting, mapped to MITRE ATT&CK
+- At home, my own Wazuh lab and studies in sandbox analysis, forensics, cryptography and networks, documenting what I learn as I go
 
 ## Projects
 
-- [SOC detection lab with Wazuh](https://github.com/andreilemme/deteccoes-soc-wazuh) — SIEM in a VM with an endpoint agent, MITRE ATT&CK simulations, real alerts and documented triage (in Portuguese)
-- [Malware analysis sandbox](https://github.com/andreilemme/sandbox-analise-malwares) — isolated lab with FlareVM + REMnux on VirtualBox, static analysis script and full analysis workflow (in Portuguese)
-- [Threat Landscape / CTI](https://github.com/andreilemme/threat-landscape-cti) — threat landscape mapped to MITRE ATT&CK, with methodology, sample IOCs and an ATT&CK query script (in Portuguese)
-- [Security studies and projects](https://github.com/andreilemme/estudos-e-projetos-seguranca) — 18 studies and projects: incident response, digital forensics, CVSS/OWASP, privilege escalation, RSA/GnuPG cryptography, NGINX/Unbound, threat modeling and networks, with a defensive SOC reading (in Portuguese)
-- [Red Team studies and projects](https://github.com/andreilemme/estudos-red-team) — offensive techniques in authorized labs with a defensive reading: passive and active reconnaissance and manual web application exploration, from the TryHackMe Jr Penetration Tester path (in Portuguese)
+- [SOC detection lab with Wazuh](https://github.com/andreilemme/deteccoes-soc-wazuh): SIEM in a VM with an endpoint agent, MITRE ATT&CK simulations, real alerts and documented triage (in Portuguese)
+- [Malware analysis sandbox](https://github.com/andreilemme/sandbox-analise-malwares): isolated lab with FlareVM + REMnux on VirtualBox, static analysis script and full analysis workflow (in Portuguese)
+- [Threat Landscape / CTI](https://github.com/andreilemme/threat-landscape-cti): threat landscape mapped to MITRE ATT&CK, with methodology, sample IOCs and an ATT&CK query script (in Portuguese)
+- [Security studies and projects](https://github.com/andreilemme/estudos-e-projetos-seguranca): 18 studies and projects: incident response, digital forensics, CVSS/OWASP, privilege escalation, RSA/GnuPG cryptography, NGINX/Unbound, threat modeling and networks, with a defensive SOC reading (in Portuguese)
+- [Red Team studies and projects](https://github.com/andreilemme/estudos-red-team): offensive techniques in authorized labs with a defensive reading: passive and active reconnaissance and manual web application exploration, from the TryHackMe Jr Penetration Tester path (in Portuguese)
 
 ## Tools
 
@@ -33,11 +30,11 @@ Wazuh · CrowdStrike Falcon · Trend Micro · Wireshark · Nmap · Splunk/SIEM �
 
 ## Certifications
 
-- **OCI Foundations Associate (Oracle certification)** — Oracle (2026)
-- SOC Analyst Learning Path — LetsDefend (2026)
-- Foundation Level Threat Intelligence Analyst — ArcX (2026)
-- Google Cybersecurity Professional — Google (2025)
-- SOC Analyst in the AI Era — IBSEC (2026)
+- **OCI Foundations Associate (Oracle certification)**: Oracle (2026)
+- SOC Analyst Learning Path, LetsDefend (2026)
+- Foundation Level Threat Intelligence Analyst, ArcX (2026)
+- Google Cybersecurity Professional, Google (2025)
+- SOC Analyst in the AI Era, IBSEC (2026)
 
 Full list on LinkedIn.
 

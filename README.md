@@ -10,22 +10,19 @@ Estudante de Tecnologia em Segurança da Informação na FATEC Americana (2024�
 
 ## O que eu faço
 
-- Monitoramento e triagem de alertas de segurança (SOC N1/N2)
-- Resposta a incidentes, planos de resposta e análise de IOCs
-- Gestão de vulnerabilidades com CVSS e OWASP Risk Rating
-- Threat Intelligence, Threat Hunting e mapeamento no MITRE ATT&CK
-- Análise de malwares em sandbox e perícia forense digital
-- Criptografia aplicada: RSA, GnuPG, hashes e assinatura digital
-- Redes e segmentação: firewalls, NGINX, DNS e modelagem de ameaças
-- DLP no Google Workspace
+- Triagem de alertas em SOC N1/N2, mais de 10 por dia no CPQD, com CrowdStrike Falcon e Trend Micro num ambiente de mais de 1.000 endpoints
+- Resposta a incidentes e gestão de vulnerabilidades, cerca de 20 patches por semana e críticos corrigidos em até 15 dias
+- DLP no Google Workspace, que ajudei a construir do zero e colocar em produção
+- Threat Intelligence e Threat Hunting ocasional, com mapeamento no MITRE ATT&CK
+- Em casa, lab próprio com Wazuh e estudos de sandbox, forense, criptografia e redes, sempre documentando o que aprendo
 
 ## Projetos
 
-- [Lab de detecção SOC com Wazuh](https://github.com/andreilemme/deteccoes-soc-wazuh) — SIEM em VM com agente no endpoint, simulações MITRE ATT&CK, alertas reais e triagem documentada
-- [Sandbox para análise de malwares](https://github.com/andreilemme/sandbox-analise-malwares) — laboratório isolado com FlareVM + REMnux no VirtualBox, com script de análise estática e fluxo completo de análise
-- [Threat Landscape / CTI](https://github.com/andreilemme/threat-landscape-cti) — panorama de ameaças mapeado no MITRE ATT&CK, com metodologia, IOCs de exemplo e script de consulta ao ATT&CK
-- [Estudos e projetos de segurança](https://github.com/andreilemme/estudos-e-projetos-seguranca) — 18 estudos e projetos: resposta a incidentes, perícia forense, CVSS/OWASP, escalonamento de privilégio, criptografia RSA/GnuPG, [NGINX/Unbound](https://github.com/andreilemme/estudos-e-projetos-seguranca/blob/main/redes/nginx-unbound-laboratorio.md), modelagem de ameaças e redes, com leitura defensiva para SOC
-- [Estudos e projetos de Red Team](https://github.com/andreilemme/estudos-red-team) — técnicas ofensivas em laboratório autorizado, com leitura defensiva: reconhecimento passivo e ativo e exploração manual de aplicação web, a partir da trilha Jr Penetration Tester do TryHackMe
+- [Lab de detecção SOC com Wazuh](https://github.com/andreilemme/deteccoes-soc-wazuh): SIEM em VM com agente no endpoint, simulações MITRE ATT&CK, alertas reais e triagem documentada
+- [Sandbox para análise de malwares](https://github.com/andreilemme/sandbox-analise-malwares): laboratório isolado com FlareVM + REMnux no VirtualBox, com script de análise estática e fluxo completo de análise
+- [Threat Landscape / CTI](https://github.com/andreilemme/threat-landscape-cti): panorama de ameaças mapeado no MITRE ATT&CK, com metodologia, IOCs de exemplo e script de consulta ao ATT&CK
+- [Estudos e projetos de segurança](https://github.com/andreilemme/estudos-e-projetos-seguranca): 18 estudos e projetos: resposta a incidentes, perícia forense, CVSS/OWASP, escalonamento de privilégio, criptografia RSA/GnuPG, [NGINX/Unbound](https://github.com/andreilemme/estudos-e-projetos-seguranca/blob/main/redes/nginx-unbound-laboratorio.md), modelagem de ameaças e redes, com leitura defensiva para SOC
+- [Estudos e projetos de Red Team](https://github.com/andreilemme/estudos-red-team): técnicas ofensivas em laboratório autorizado, com leitura defensiva: reconhecimento passivo e ativo e exploração manual de aplicação web, a partir da trilha Jr Penetration Tester do TryHackMe
 
 ## Ferramentas
 
@@ -33,11 +30,11 @@ Wazuh · CrowdStrike Falcon · Trend Micro · Wireshark · Nmap · Splunk/SIEM �
 
 ## Certificações
 
-- [**OCI Foundations Associate (certificação Oracle)**](https://catalog-education.oracle.com/pls/certview/sharebadge?id=B2E97D4AEF399EA3FFCBA9C254763D5D7E8454FABA976313C3DCF66302DFE0AF) — Oracle (2026)
-- [SOC Analyst Learning Path](https://app.letsdefend.io//certificate/show/1d194e99-ae3a-41ce-af8c-2c80a4c3c28f) — LetsDefend (2026)
-- Foundation Level Threat Intelligence Analyst — ArcX (2026)
-- Google Cybersecurity Professional — Google (2025)
-- [Analista SOC na Era da IA](https://certs.ibsec.com.br?cert_hash=e0245631a0be7ed1) — IBSEC (2026)
+- [**OCI Foundations Associate (certificação Oracle)**](https://catalog-education.oracle.com/pls/certview/sharebadge?id=B2E97D4AEF399EA3FFCBA9C254763D5D7E8454FABA976313C3DCF66302DFE0AF): Oracle (2026)
+- [SOC Analyst Learning Path](https://app.letsdefend.io//certificate/show/1d194e99-ae3a-41ce-af8c-2c80a4c3c28f): LetsDefend (2026)
+- Foundation Level Threat Intelligence Analyst, ArcX (2026)
+- Google Cybersecurity Professional, Google (2025)
+- [Analista SOC na Era da IA](https://certs.ibsec.com.br?cert_hash=e0245631a0be7ed1): IBSEC (2026)
 
 Lista completa no LinkedIn.
 
