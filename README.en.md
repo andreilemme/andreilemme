@@ -26,15 +26,17 @@ Information Security student at FATEC Americana (2024–2027). Former Infrastruc
 
 ## Tools
 
-Wazuh · CrowdStrike Falcon · Trend Micro · Wireshark · Nmap · Splunk/SIEM · MITRE ATT&CK · GnuPG · NGINX · Google Workspace Admin/DLP · Linux · Windows · Python · VirusTotal
+Wazuh · CrowdStrike Falcon · Trend Micro · Wireshark · Nmap · MITRE ATT&CK · GnuPG · NGINX · Google Workspace Admin/DLP · Linux · Windows · Python · VirusTotal
 
 ## Certifications
 
-- **OCI Foundations Associate (Oracle certification)**: Oracle (2026)
-- SOC Analyst Learning Path, LetsDefend (2026)
+- [Fortinet NSE 2 Certified in Cybersecurity](https://www.credly.com/badges/981d6e10-63d8-41e5-873c-e75e8e6f9f4a/public_url): Fortinet (2026)
+- [Fortinet NSE 1 Certified in Cybersecurity](https://www.credly.com/badges/d3aed84b-60ae-401c-bbc2-194fc097b0a3/public_url): Fortinet (2026)
+- [**OCI Foundations Associate (Oracle certification)**](https://catalog-education.oracle.com/pls/certview/sharebadge?id=B2E97D4AEF399EA3FFCBA9C254763D5D7E8454FABA976313C3DCF66302DFE0AF): Oracle (2026)
+- [SOC Analyst Learning Path](https://app.letsdefend.io//certificate/show/1d194e99-ae3a-41ce-af8c-2c80a4c3c28f): LetsDefend (2026)
 - [Foundation Level Threat Intelligence Analyst](https://arcx.io/verify-certificate?id=3eacc267bb3797b712fbac6f96d5882999c8db82&k=03a222a2d7524e6c9aa2d24db778ae83&utm_source=arcx_badge&utm_medium=social): ArcX (2026)
 - [Google Cybersecurity Professional](https://www.credly.com/badges/dc720d9c-fe3e-4f83-bbad-63e6bfeb73cf/linked_in_profile): Google (2025)
-- SOC Analyst in the AI Era, IBSEC (2026)
+- [SOC Analyst in the AI Era](https://certs.ibsec.com.br?cert_hash=e0245631a0be7ed1): IBSEC (2026)
 
 Full list on LinkedIn.
 
