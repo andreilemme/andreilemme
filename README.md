@@ -10,7 +10,7 @@ Estudante de Tecnologia em Segurança da Informação na FATEC Americana (2024�
 
 ## O que eu faço
 
-- Triagem de alertas em SOC N1/N2 no CPQD, frequentemente mais de 10 por dia, com CrowdStrike Falcon (EDR) e Trend Micro (XDR) num ambiente de mais de 1.000 endpoints
+- Triagem de alertas em SOC N1/N2 no CPQD, frequentemente mais de 10 por dia, com CrowdStrike Falcon (EDR) e Trend Micro Vision One (XDR) num ambiente de mais de 1.000 endpoints
 - Resposta a incidentes e gestão de vulnerabilidades, cerca de 20 patches por semana e críticos corrigidos em até 15 dias
 - DLP no Google Workspace, que ajudei a construir do zero e colocar em produção
 - Threat Intelligence e Threat Hunting ocasional, com mapeamento no MITRE ATT&CK
@@ -26,7 +26,7 @@ Estudante de Tecnologia em Segurança da Informação na FATEC Americana (2024�
 
 ## Ferramentas
 
-Wazuh · CrowdStrike Falcon · Trend Micro · Wireshark · Nmap · MITRE ATT&CK · GnuPG · NGINX · Google Workspace Admin/DLP · Linux · Windows · Python · VirusTotal
+Wazuh · CrowdStrike Falcon · Trend Micro Vision One · Wireshark · Nmap · MITRE ATT&CK · GnuPG · NGINX · Google Workspace Admin/DLP · Linux · Windows · Python · VirusTotal
 
 ## Certificações
 
